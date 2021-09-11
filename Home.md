@@ -7,5 +7,5 @@ Unravel, a [Genius](https://genius.com/) clone, is a website that that allows us
 ## [MVP Feature List](https://github.com/heyarnold23/AA-solo-project/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
-## Database Schema
+## [Database Schema](https://github.com/heyarnold23/Genius-Clone-Project/wiki/Database-Schema)
 Schema of the PostgresQL database
