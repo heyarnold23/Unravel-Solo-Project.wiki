@@ -1,4 +1,4 @@
-# Welcome to the AA-solo-project wiki!
+# Welcome to the Unravel wiki!
 
 This project will be based off of the website [Genius](https://genius.com/).
 
