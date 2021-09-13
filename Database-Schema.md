@@ -19,6 +19,8 @@
 | id      | integer | not null, primary key |
 |   artistName    | String      | not null  |
 | name | String      | not null    |
+| albumUrl | String      | not null    |
+| backgroundArtUrl | String      | not null    |
 | body | text      | not null    |
 |  created_at | timestamp      | not null    |
 |  updated_at | timestamp      | not null    |
