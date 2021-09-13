@@ -19,6 +19,7 @@
 | id      | integer | not null, primary key |
 |   artistName    | String      | not null  |
 | name | String      | not null    |
+| albumName | String      | not null    |
 | albumUrl | String      | not null    |
 | backgroundArtUrl | String      | not null    |
 | body | text      | not null    |
